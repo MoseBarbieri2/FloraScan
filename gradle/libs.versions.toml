@@ -1,5 +1,5 @@
 [versions]
-agp = "9.1.0"
+agp = "9.5.3"
 cardview = "1.0.0"
 coreKtx = "1.17.0"
 glide = "5.0.5"
@@ -12,7 +12,7 @@ activity = "1.12.4"
 constraintlayout = "2.2.1"
 fragmentKtx = "1.8.9"
 recyclerview = "1.4.0"
-ksp = "2.0.0-1.0.24" #TODO ROOM 1. Aggiungiamo KSP
+ksp = "2.3.6" #TODO ROOM 1. Aggiungiamo KSP
 retrofit = "3.0.0"
 moshi = "1.15.2"
 lifecycleRuntimeKtx = "2.10.0"
